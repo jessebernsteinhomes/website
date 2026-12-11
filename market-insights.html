@@ -22,12 +22,6 @@
   <link rel="preload" as="image" href="/.netlify/images?url=%2Fdreamstime_xxl_139854607.jpg&amp;w=1920&amp;q=75" fetchpriority="high" />
   <link rel="stylesheet" href="styles.css" />
   <style>
-    /* Logo image in nav */
-    .nav__logo--img { display: flex !important; flex-direction: column; align-items: flex-start; gap: 2px; }
-    .nav__logo-img { height: 60px; width: auto; display: block; }
-    @media (max-width: 960px) { .nav__logo-img { height: 52px; } }
-    @media (max-width: 768px) { .nav__logo-img { height: 44px; } }
-    @media (max-width: 480px) { .nav__logo-img { height: 38px; } }
     .market-stat-card { background: var(--white); padding: 36px 32px; border-radius: 2px; border-top: 3px solid var(--gold); }
     .market-stat-card__num { font-family: var(--font-serif); font-size: 44px; font-weight: 300; color: var(--charcoal); line-height: 1; margin-bottom: 8px; }
     .market-stat-card__label { font-size: 11px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--charcoal-soft); margin-bottom: 8px; }
@@ -59,7 +53,7 @@
   </style>
 </head>
 <body>
-  <nav class="nav" role="navigation">
+  <nav class="nav nav--image-logo" role="navigation">
     <div class="nav__inner">
       <a href="index.html" class="nav__logo nav__logo--img">
         <img src="jesse-logo.svg" alt="Jesse Bernstein Homes" class="nav__logo-img" />
