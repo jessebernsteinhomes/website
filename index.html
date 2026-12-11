@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="home-page">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -27,36 +27,18 @@
   <link rel="preload" as="image" href="/.netlify/images?url=%2Fdreamstime_xxl_139854607.jpg&amp;w=1920&amp;q=75" fetchpriority="high" />
   <link rel="stylesheet" href="styles.css" />
   <style>
-    /* Clickable image logo in nav */
-    .nav__logo--img {
-      display: flex !important;
-      flex-direction: column;
-      align-items: flex-start;
-      gap: 2px;
-      text-decoration: none;
-      line-height: 1;
-    }
-    .nav__logo-img {
-      height: 60px;
-      width: auto;
-      display: block;
-    }
     .nav__logo-tag--sub {
       font-size: 10px;
       letter-spacing: 0.18em;
       text-transform: uppercase;
+      white-space: nowrap;
       color: var(--gold);
       margin-top: 2px;
     }
-    @media (max-width: 960px) {
-      .nav__logo-img { height: 52px; }
-    }
     @media (max-width: 768px) {
-      .nav__logo-img { height: 44px; }
       .nav__logo-tag--sub { font-size: 9px; letter-spacing: 0.14em; }
     }
     @media (max-width: 480px) {
-      .nav__logo-img { height: 38px; }
       .nav__logo-tag--sub { display: none; }
     }
 
@@ -271,7 +253,7 @@
   </style>
 </head>
 <body>
-  <nav class="nav" role="navigation" aria-label="Main navigation">
+  <nav class="nav nav--image-logo" role="navigation" aria-label="Main navigation">
     <div class="nav__inner">
       <a href="index.html" class="nav__logo nav__logo--img" aria-label="Jesse Bernstein Homes Home">
         <img src="jesse-logo.svg" alt="Jesse Bernstein" class="nav__logo-img" />
@@ -512,6 +494,24 @@
                   <div class="listing-card__detail">5 <span>Baths</span></div>
                   <div class="listing-card__detail">4,628 <span>Sq Ft</span></div>
                   <div class="listing-card__detail">Rustic <span>Canyon</span></div>
+                </div>
+              </div>
+            </a>
+          </article>
+          <article class="listing-card reveal reveal-delay-5">
+            <a href="https://www.coldwellbankerhomes.com/ca/marina-del-rey/808-howard-st/pid_75006488/" target="_blank" rel="noopener">
+              <div class="listing-card__media">
+                <img src="https://m.cbhomes.com/p/510/26111075/2fd3a1b1Fe0C4E6/pdl23tp.webp" alt="808 Howard St, Marina del Rey" loading="lazy" decoding="async" />
+                <span class="listing-card__badge">Active</span>
+              </div>
+              <div class="listing-card__body">
+                <div class="listing-card__price">$3,900,000</div>
+                <div class="listing-card__address">808 Howard St, Marina del Rey, CA 90292</div>
+                <div class="listing-card__details">
+                  <div class="listing-card__detail">3 <span>Beds</span></div>
+                  <div class="listing-card__detail">4 <span>Baths</span></div>
+                  <div class="listing-card__detail">4,042 <span>Sq Ft</span></div>
+                  <div class="listing-card__detail">Roof <span>Deck</span></div>
                 </div>
               </div>
             </a>
